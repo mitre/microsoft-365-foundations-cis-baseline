@@ -4,7 +4,7 @@ maintainer: "MITRE SAF Team"
 copyright: "MITRE, 2024"
 copyright_email: "saf@groups.mitre.org"
 license: "Apache-2.0"
-summary: "InSpec Validation Profile for the CIS Microsoft 365 Foundations Benchmark"
+summary: "InSpec profile with tests mapped to the CIS Microsoft 365 Foundations Benchmark v3.1.0 - 2024-04-29"
 version: 3.1.2
 inspec_version: ">= 6"
 depends:
