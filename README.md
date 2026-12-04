@@ -1,7 +1,5 @@
 # Microsoft 365 Foundation CIS Benchmark
-This InSpec Profile was created to facilitate testing and auditing of `CIS Microsoft 365 Benchmark`
-infrastructure and applications when validating compliancy with [Center for Internet Security (CIS) Benchmark](https://www.cisecurity.org/cis-benchmarks)
-requirements.
+This InSpec profile contains tests mapped to the [CIS Microsoft 365 Foundations Benchmark v3.1.0](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
  
 - Profile Version: **3.1.2**
 - Benchmark Date: **2024-04-29**
@@ -11,10 +9,7 @@ requirements.
 This profile was developed to reduce the time it takes to perform a security check based upon the
 CIS Guidance from the Center for Internet Security (CIS).
  
-The CIS Microsoft 365 Foundation CIS Profile uses the [InSpec](https://github.com/inspec/inspec)
-open-source compliance validation language to support automation of the required compliance, security
-and policy testing for Assessment and Authorization (A&A) and Authority to Operate (ATO) decisions
-and Continuous Authority to Operate (cATO) processes.
+The CIS Microsoft 365 Foundations Benchmark v3.1.0 profile uses the [InSpec](https://github.com/inspec/inspec) open-source language to automate the security and policy tests described by the benchmark.
 
 The Microsoft 365 CIS Benchmark includes security requirements for a Microsoft 365 environment.
  
